@@ -2,6 +2,16 @@
   "manifest_version": 2,
   "id": "inittest",
   "title": "InitTest",
-  "root_osn_id": "",
-  "osns": []
+  "root_osn_id": "9bf8ccd7-1ec4-4ccc-a09e-4781674d3e6e.osn",
+  "osns": [
+    {
+      "id": "9bf8ccd7-1ec4-4ccc-a09e-4781674d3e6e.osn",
+      "path": "9bf8ccd7-1ec4-4ccc-a09e-4781674d3e6e.osn.yaml",
+      "graph": {
+        "parent_osn_ids": [],
+        "child_osn_ids": [],
+        "standard_ancestor_osn_ids": []
+      }
+    }
+  ]
 }

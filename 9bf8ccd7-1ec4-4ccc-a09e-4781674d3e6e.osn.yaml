@@ -1,0 +1,19 @@
+id: 9bf8ccd7-1ec4-4ccc-a09e-4781674d3e6e.osn
+title: HTML Document with InitTest Text
+owner: Ram
+output_spec: >-
+  An HTML document displaying the text 'InitTest' as the primary visible content. The document is
+  complete, standalone, and renders correctly in a browser without external dependencies.
+success_evidences:
+  - evidence_id: ev.direct.screen_shot.1
+    kind: SCREEN-SHOT
+    direct: true
+    inspection_prompt: >-
+      The browser window showing the rendered HTML page with the text 'InitTest' clearly visible as
+      the primary content on the page
+graph:
+  parent_osn_ids: []
+  child_osn_ids: []
+  standard_ancestor_osn_ids: []
+schema_version: osn/0.4
+file_name: 9bf8ccd7-1ec4-4ccc-a09e-4781674d3e6e.osn
